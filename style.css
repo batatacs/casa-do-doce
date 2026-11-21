@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Casa do Doce — Vila Artesanal (Santa Rita do Passa Quatro - SP)
+   Author: anderson d camilo | JC Digital Agency
+   ========================================================================== */
+
+/* Evita zoom automático no Safari do iPhone ao tocar em campos de formulário */
+@media (max-width: 768px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Textura sutil de papel artesanal e acabamentos dourados */
+.bg-grain {
+  background-image: radial-gradient(rgba(166, 99, 35, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.gold-border-subtle {
+  border: 1px solid rgba(223, 184, 92, 0.28);
+}
+
+.hero-radial {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(196, 125, 53, 0.22), transparent 48%),
+    radial-gradient(circle at 15% 85%, rgba(223, 184, 92, 0.14), transparent 45%),
+    linear-gradient(155deg, #160B06 0%, #24130C 52%, #190D07 100%);
+}
+
+/* Pulso periódico suave para o botão flutuante do WhatsApp (chama atenção com elegância) */
+@keyframes whatsappPeriodicPulse {
+  0%, 65%, 100% {
+    transform: scale(1);
+    box-shadow: 0 10px 26px -6px rgba(37, 211, 102, 0.45), 0 0 0 0 rgba(37, 211, 102, 0.45);
+  }
+  78% {
+    transform: scale(1.07);
+    box-shadow: 0 14px 32px -4px rgba(37, 211, 102, 0.6), 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+  88% {
+    transform: scale(1.02);
+    box-shadow: 0 10px 26px -6px rgba(37, 211, 102, 0.45), 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.wa-pulse-active {
+  animation: whatsappPeriodicPulse 5s ease-in-out infinite;
+}
+
+/* Acabamento metálico de alto padrão para o Cartão VIP */
+.vip-card-luxury {
+  background:
+    radial-gradient(circle at 88% 15%, rgba(242, 214, 138, 0.22), transparent 45%),
+    radial-gradient(circle at 12% 90%, rgba(196, 125, 53, 0.18), transparent 45%),
+    linear-gradient(135deg, #1E1009 0%, #331B10 52%, #170B05 100%);
+  box-shadow:
+    0 20px 45px -12px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(242, 214, 138, 0.35);
+}
+
+/* Efeito Sensorial de Luz & Inclinação 3D (Mouse Desktop + Deslizar Dedo no Celular) */
+.luxury-spotlight-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.luxury-spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--glow-opacity, 0);
+  background: radial-gradient(
+    340px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(242, 214, 138, 0.16),
+    rgba(196, 125, 53, 0.06) 42%,
+    transparent 75%
+  );
+  transition: opacity 0.35s ease;
+  z-index: 1;
+}
+
+/* Micro-interação Tátil Universal para TODOS os Botões & Pílulas */
+.btn-luxury-sheen,
+.luxury-action-btn {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease;
+}
+
+.btn-luxury-sheen::before,
+.luxury-action-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--btn-glow, 0);
+  background: radial-gradient(
+    140px circle at var(--btn-x, 50%) var(--btn-y, 50%),
+    rgba(242, 214, 138, 0.32),
+    transparent 72%
+  );
+  transition: opacity 0.28s ease;
+}
+
+.btn-luxury-sheen::after,
+.luxury-action-btn::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.65s ease;
+  pointer-events: none;
+}
+
+.btn-luxury-sheen:hover,
+.luxury-action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-luxury-sheen:active,
+.luxury-action-btn:active {
+  transform: scale(0.97);
+}
+
+.btn-luxury-sheen:hover::after,
+.btn-luxury-sheen:active::after,
+.luxury-action-btn:hover::after,
+.luxury-action-btn:active::after {
+  left: 150%;
+}
+
+/* Entrada suave ao rolar a página (com visibilidade garantida em qualquer tela/print) */
+.reveal-on-scroll {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-on-scroll.will-animate {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.reveal-on-scroll.will-animate.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
