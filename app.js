@@ -18,8 +18,8 @@ const CASA_DOCE_CONFIG = {
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJ9dGPXyYfuJQRkmEvv4sOvag",
   // Vídeo ambiente atual (flor suave). Quando o vídeo da influenciadora estiver pronto, basta colar o caminho/link .mp4 aqui:
   heroBgVideoUrl: "assets/hero-vila.mp4",
-  influencerVideoUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
-  influencerFallbackUrl: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+  influencerVideoUrl: "assets/Video-Apresentação.mp4",
+  influencerFallbackUrl: "assets/Video-Apresentação.mp4",
   influencerTitle: "Por Dentro da Casa do Doce",
   influencerSubtitle: "Um passeio sensorial pelos aromas, tachos artesanais e peças feitas à mão em Santa Rita do Passa Quatro."
 };
